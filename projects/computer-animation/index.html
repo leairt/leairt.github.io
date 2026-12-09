@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#c6283d">
+    <title>Computer Animation · Lea Irt</title>
+    <meta name="description" content="Character motion, mesh deformation and fluid simulation in nine C++ and OpenGL practical sessions at École Polytechnique.">
+    <meta property="og:title" content="Computer Animation · Lea Irt">
+    <meta property="og:description" content="Character motion, mesh deformation and fluid simulation in nine C++ and OpenGL practical sessions at École Polytechnique.">
+    <meta property="og:type" content="website">
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+    <link rel="stylesheet" href="/styles/base.css">
+    <link rel="stylesheet" href="/styles/projects.css">
+    <link rel="stylesheet" href="/styles/case-studies.css">
+  </head>
+  <body id="top" class="project-page">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="nav">
+      <a class="logo" href="/" aria-label="Lea Irt — Home"><img src="/assets/leairt-darkgray.svg" alt="Lea Irt" width="109" height="45"></a>
+      <nav aria-label="Main navigation"><a href="/projects/" aria-current="page">Projects</a><a href="#contact">Contact</a></nav>
+    </header>
+    <main id="main" class="study case-study">
+      <a class="project-back" href="/projects/"><svg class="project-arrow" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M26 16H6m9-9-9 9 9 9"/></svg><span>All projects</span></a>
+      <header class="case-hero">
+        <div class="case-hero-copy">
+          <p>Animation coursework · 2026</p>
+          <h1>Computer Animation</h1>
+          <p>In nine practical sessions (TDs), we explored how characters move, cloth folds and fluids flow.</p>
+        </div>
+        <img class="animation-hero-image" src="/assets/computer-animation/water-ripples.webp" alt="Ripples spreading across a reflective pool">
+      </header>
+      <ul class="project-keywords" aria-label="Project keywords"><li>C++</li><li>OpenGL</li><li>Physical simulation</li></ul>
+      <div class="research-layout">
+        <nav class="research-nav" aria-label="Project contents">
+          <a href="#overview">Overview</a>
+          <a href="#motion">Building motion</a>
+          <a href="#characters">Animating a character</a>
+          <a href="#deformation">Contact and deformation</a>
+          <a href="#fluids">Simulating fluids</a>
+        </nav>
+        <div class="research-content">
+          <section class="research-section" id="overview" aria-labelledby="overview-title">
+            <h2 id="overview-title">Overview</h2>
+            <p>The TDs were part of the <a class="institution-link" href="https://synapses.polytechnique.fr/catalogue/2026-2027/ue/880/CSC-51085-EP-computer-animation?from=P5526">Computer Animation course at École Polytechnique</a> in autumn 2026. We worked with examples in C++ and OpenGL. Marie-Paule Cani and Mathieu Desbrun taught the course, with Xianjin (Xavier) Gong as teaching assistant.</p>
+          </section>
+          <section class="research-section" id="motion" aria-labelledby="motion-title">
+            <h2 id="motion-title">Building motion</h2>
+            <p>The first TDs covered rotating shapes and bouncing particles. Gravity pulls each particle down, and it loses a little speed each time it hits the ground.</p>
+            <div class="animation-gallery">
+              <figure>
+                <img src="/assets/computer-animation/scene-fundamentals.webp" alt="Rotating shapes beside a textured grid" loading="lazy">
+                <figcaption>The grid shows how the surface moves.</figcaption>
+              </figure>
+              <figure>
+                <img src="/assets/computer-animation/trajectories.gif" alt="Particles tracing arcs above the ground" loading="lazy">
+                <figcaption>The particles rise a little less after each bounce.</figcaption>
+              </figure>
+            </div>
+          </section>
+          <section class="research-section" id="characters" aria-labelledby="characters-title">
+            <h2 id="characters-title">Animating a character</h2>
+            <p>We looked at how a character goes from standing still to walking. Blending two animation clips smooths out the first step. In another example, inverse kinematics adjusts the arm so the hand reaches a target.</p>
+            <div class="animation-gallery">
+              <figure>
+                <img src="/assets/computer-animation/character-animation.webp" alt="Three humanoids in different poses" loading="lazy">
+                <figcaption>The character turns its head toward the camera as it moves.</figcaption>
+              </figure>
+              <figure>
+                <img src="/assets/computer-animation/cow.gif" alt="Animated cow mesh bending as its joints move" loading="lazy">
+                <figcaption>Skinning weights control how the cow’s body bends at each joint.</figcaption>
+              </figure>
+            </div>
+            <p>In lectures, we also looked at facial expressions. A blendshape can raise a brow or lift the corner of a mouth. Combining a few of these movements creates an expression.</p>
+          </section>
+          <section class="research-section" id="deformation" aria-labelledby="deformation-title">
+            <h2 id="deformation-title">Contact and deformation</h2>
+            <p>One TD focused on what happens when two spheres collide. Later examples showed how objects change shape when pulled, dropped or held in place.</p>
+            <div class="animation-gallery">
+              <figure>
+                <img src="/assets/computer-animation/collisions.gif" alt="Colored spheres colliding inside a box" loading="lazy">
+                <figcaption>The amount of bounce changes how the spheres settle.</figcaption>
+              </figure>
+              <figure>
+                <img src="/assets/computer-animation/handles.gif" alt="A bunny mesh bending around a handle" loading="lazy">
+                <figcaption>Dragging a point pulls the bunny’s surface along with it.</figcaption>
+              </figure>
+              <figure>
+                <img src="/assets/computer-animation/shape-matching.gif" alt="A soft body striking the floor" loading="lazy">
+                <figcaption>The soft body keeps a dent after it hits the floor.</figcaption>
+              </figure>
+              <figure>
+                <img src="/assets/computer-animation/cloth.webp" alt="Checkered cloth hanging from its corners" loading="lazy">
+                <figcaption>The wind folds the cloth between its fixed corners.</figcaption>
+              </figure>
+            </div>
+          </section>
+          <section class="research-section" id="fluids" aria-labelledby="fluids-title">
+            <h2 id="fluids-title">Simulating fluids</h2>
+            <p>In the final TDs, we compared two ways to simulate a fluid. In one scene, nearby particles push on each other. The other tracks the flow on a grid, with colored dye to show its path.</p>
+            <div class="animation-gallery">
+              <figure>
+                <img src="/assets/computer-animation/sph.gif" alt="Fluid particles moving inside a container" loading="lazy">
+                <figcaption>Each particle responds to the particles around it.</figcaption>
+              </figure>
+              <figure>
+                <img src="/assets/computer-animation/dye.gif" alt="Red and green dye swirling together" loading="lazy">
+                <figcaption>Red and green dye trace the swirling flow.</figcaption>
+              </figure>
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+    <footer class="contact" id="contact">
+      <h2 class="contact-title">Contact</h2>
+      <div class="contact-main">
+        <div class="contact-links"><a href="mailto:lea.irt@polytechnique.edu" aria-label="Email Lea Irt"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="m3 6 9 7 9-7"/></svg><span>Email · lea.irt@polytechnique.edu</span></a><a href="https://www.linkedin.com/in/lea-irt-5a658329a/" aria-label="Lea Irt on LinkedIn" target="_blank" rel="noopener noreferrer"><svg class="icon" viewBox="0 0 24 24" fill="currentColor" stroke="none" aria-hidden="true" focusable="false"><circle cx="5.5" cy="5.2" r="1.9"/><path d="M3.9 9h3.2v12H3.9zM10 9h3.2v1.6c.8-1.2 2-1.9 3.5-1.9 3 0 4.3 1.9 4.3 5.2V21h-3.2v-6.4c0-1.8-.6-2.7-2.1-2.7s-2.5 1-2.5 2.7V21H10z"/></svg><span>LinkedIn · Lea Irt</span></a><a href="https://github.com/leairt" aria-label="Lea Irt on GitHub" target="_blank" rel="noopener noreferrer"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-4 1-4-2-6-2m12 5v-3.5c0-1 .1-1.6-.5-2.2 3.3-.4 6.5-1.6 6.5-7A5.5 5.5 0 0 0 19.5 5c.1-1.1.1-2.3-.5-3-1.9 0-3.1 1-4 1.5a15 15 0 0 0-6 0C8.1 3 6.9 2 5 2c-.6.7-.6 1.9-.5 3A5.5 5.5 0 0 0 3 9.3c0 5.4 3.2 6.6 6.5 7-.6.6-.5 1.2-.5 2.2V22"/></svg><span>GitHub · leairt</span></a><a href="https://www.instagram.com/leairt/" aria-label="Lea Irt on Instagram, @leairt" target="_blank" rel="noopener noreferrer"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg><span>Instagram · @leairt</span></a></div>
+      </div>
+      <div class="footline"><span>LEA IRT © 2026</span><span>BELGRADE / PARIS</span><a class="back-top" href="#top" aria-label="Back to top"><span>Back to top</span><svg class="icon top-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5m-6 6 6-6 6 6"/></svg></a></div>
+    </footer>
+  </body>
+</html>

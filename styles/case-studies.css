@@ -224,3 +224,40 @@
 @media (max-width: 480px) {
   .prediction-pair { grid-template-columns: 1fr; max-width: 260px; margin-inline: auto; }
 }
+
+.animation-hero-image {
+  align-self: center;
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.animation-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px 24px;
+  max-width: 800px;
+  margin: 28px auto;
+}
+
+.animation-gallery figure {
+  display: grid;
+  grid-template-rows: 235px auto;
+  justify-items: center;
+  margin: 0;
+  text-align: center;
+}
+
+.animation-gallery img {
+  align-self: center;
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+@media (max-width: 700px) {
+  .animation-gallery { grid-template-columns: 1fr; }
+  .animation-gallery figure { grid-template-rows: auto auto; }
+}

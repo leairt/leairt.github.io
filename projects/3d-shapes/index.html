@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#c6283d">
+    <title>3D Shapes · Lea Irt</title>
+    <meta name="description" content="Coursework on curve interpolation, mesh subdivision, geodesic distance and tangent vector fields.">
+    <meta property="og:title" content="3D Shapes · Lea Irt">
+    <meta property="og:description" content="Coursework on curve interpolation, mesh subdivision, geodesic distance and tangent vector fields.">
+    <meta property="og:type" content="website">
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+    <link rel="stylesheet" href="/styles/base.css">
+    <link rel="stylesheet" href="/styles/projects.css">
+    <link rel="stylesheet" href="/styles/case-studies.css">
+  </head>
+  <body id="top" class="project-page">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="nav">
+      <a class="logo" href="/" aria-label="Lea Irt — Home"><img src="/assets/leairt-darkgray.svg" alt="Lea Irt" width="109" height="45"></a>
+      <nav aria-label="Main navigation"><a href="/projects/" aria-current="page">Projects</a><a href="#contact">Contact</a></nav>
+    </header>
+    <main id="main" class="study case-study">
+      <a class="project-back" href="/projects/"><svg class="project-arrow" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M26 16H6m9-9-9 9 9 9"/></svg><span>All projects</span></a>
+      <header class="case-hero">
+        <div class="case-hero-copy">
+          <p>Computer graphics coursework · 2026</p>
+          <h1>3D Shapes</h1>
+          <p>In Digital Representations and Analysis of Shapes, I studied how curves, point sets and triangle meshes represent geometry.</p>
+        </div>
+        <img class="animation-hero-image" src="/assets/3d-shapes/loop.png" alt="Three meshes of a lowercase a at successive levels of Loop subdivision">
+      </header>
+      <ul class="project-keywords" aria-label="Project keywords"><li>Bézier curves</li><li>Triangle meshes</li><li>Parallel transport</li></ul>
+      <div class="research-layout">
+        <nav class="research-nav" aria-label="Project contents">
+          <a href="#overview">Overview</a>
+          <a href="#alignment">Transformations and alignment</a>
+          <a href="#curves">Curve design</a>
+          <a href="#meshes">Distances and flattening</a>
+          <a href="#fields">Tangent fields</a>
+        </nav>
+        <div class="research-content">
+          <section class="research-section" id="overview" aria-labelledby="overview-title">
+            <h2 id="overview-title">Overview</h2>
+            <p>Mathieu Desbrun taught the <a class="institution-link" href="https://synapses.polytechnique.fr/catalogue/2026-2027/ue/879/CSC-51074-EP-representations-numeriques-et-analyse-de-formes">course at École Polytechnique</a>.</p>
+            <p>Across nine practical sessions in autumn 2026, I worked on problems ranging from fitting a curve through samples to measuring distances along a surface. The letter above shows successive levels of Loop subdivision. With each refinement the triangles get smaller and the angular outline rounds off while the opening stays intact.</p>
+          </section>
+          <section class="research-section" id="alignment" aria-labelledby="alignment-title">
+            <h2 id="alignment-title">Transforming and aligning shapes</h2>
+            <p>TD5 also explored point-to-plane fitting and the estimation of normals from the least-variance direction in a local point neighborhood.</p>
+            <div class="animation-gallery">
+              <figure>
+                <img src="/assets/3d-shapes/scaling.gif" alt="A faceted star stretches sideways and returns to its original shape" loading="lazy">
+                <figcaption>Scaling the star independently along two axes changes its proportions. The fixed camera makes the tips easy to follow as they spread apart and draw together.</figcaption>
+              </figure>
+              <figure>
+                <img src="/assets/3d-shapes/registration.png" alt="Blue and yellow triangulated scans partially overlap" loading="lazy">
+                <figcaption>Iterative closest point alternates nearest-neighbor matching with a rigid fit. The blue and yellow surfaces show the overlap and remaining mismatch between two poses.</figcaption>
+              </figure>
+            </div>
+          </section>
+          <section class="research-section" id="curves" aria-labelledby="curves-title">
+            <h2 id="curves-title">Interpolating and designing curves</h2>
+            <p>The curve exercises also covered piecewise cubic splines, Hermite interpolation with prescribed tangents, and recursive Bézier subdivision.</p>
+            <div class="animation-gallery">
+              <figure>
+                <img src="/assets/3d-shapes/interpolation.png" alt="A blue polynomial and gray line segments pass through the same six orange samples" loading="lazy">
+                <figcaption>A single polynomial passes through all six samples. The gray segments join the same points linearly, making the polynomial’s dip between the first two samples visible.</figcaption>
+              </figure>
+              <figure>
+                <img src="/assets/3d-shapes/bezier.gif" alt="Successive interpolations of a cubic control polygon locate a moving point on the blue curve" loading="lazy">
+                <figcaption>De Casteljau’s algorithm repeatedly interpolates between adjacent control points. The last interpolation locates the moving point on the cubic and gives the tangent line there.</figcaption>
+              </figure>
+            </div>
+          </section>
+          <section class="research-section" id="meshes" aria-labelledby="meshes-title">
+            <h2 id="meshes-title">Measuring and flattening triangle meshes</h2>
+            <p>TD4 introduced mesh connectivity, vertex normals, angle-defect curvature and the cotangent Laplacian. Alongside the Loop example above, TD7 explored spherical refinement by projecting new edge midpoints onto the unit sphere, and adaptive refinement of selected triangles.</p>
+            <div class="animation-gallery">
+              <figure>
+                <img src="/assets/3d-shapes/geodesics.png" alt="Distance contours spread from a blue source region across a bunny mesh" loading="lazy">
+                <figcaption>The heat method uses short-time diffusion to estimate a distance gradient, then recovers distances with a Poisson solve. The contours trace equal distances along the bunny’s surface from a source on its flank.</figcaption>
+              </figure>
+              <figure>
+                <img src="/assets/3d-shapes/conformal.png" alt="A checkered camel head beside its flattened mesh" loading="lazy">
+                <figcaption>A constrained eigenproblem minimizes discrete conformal energy to flatten an open mesh while limiting angle distortion. The planar patch beside the camel head shows the domain of the map.</figcaption>
+              </figure>
+            </div>
+          </section>
+          <section class="research-section" id="fields" aria-labelledby="fields-title">
+            <h2 id="fields-title">Tangent vector fields on surfaces</h2>
+            <p>The lectures also covered implicit surfaces, mesh smoothing and simplification, and surface reconstruction from sampled points using Voronoi–Delaunay geometry and Poisson reconstruction.</p>
+            <div class="animation-gallery">
+              <figure>
+                <img src="/assets/3d-shapes/harmonic.png" alt="A harmonic tangent field drawn with purple arrows on a blue torus" loading="lazy">
+                <figcaption>A surface field splits into gradient, rotated-gradient and harmonic components. The arrows on the torus show the harmonic remainder, which can circulate around a handle even when its divergence and curl vanish.</figcaption>
+              </figure>
+              <figure>
+                <img src="/assets/3d-shapes/transport.png" alt="Short tangent vectors follow the triangles of a bunny mesh" loading="lazy">
+                <figcaption>Adjusting the discrete Levi-Civita connection controls holonomy around prescribed singularities. Transporting one tangent vector across adjacent faces produces the field drawn over the bunny.</figcaption>
+              </figure>
+            </div>
+            <p><small>Visuals use the course’s exercise figures and new renderings of the supplied star mesh and curve samples.</small></p>
+          </section>
+        </div>
+      </div>
+    </main>
+    <footer class="contact" id="contact">
+      <h2 class="contact-title">Contact</h2>
+      <div class="contact-main">
+        <div class="contact-links"><a href="mailto:lea.irt@polytechnique.edu" aria-label="Email Lea Irt"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="m3 6 9 7 9-7"/></svg><span>Email · lea.irt@polytechnique.edu</span></a><a href="https://www.linkedin.com/in/lea-irt-5a658329a/" aria-label="Lea Irt on LinkedIn" target="_blank" rel="noopener noreferrer"><svg class="icon" viewBox="0 0 24 24" fill="currentColor" stroke="none" aria-hidden="true" focusable="false"><circle cx="5.5" cy="5.2" r="1.9"/><path d="M3.9 9h3.2v12H3.9zM10 9h3.2v1.6c.8-1.2 2-1.9 3.5-1.9 3 0 4.3 1.9 4.3 5.2V21h-3.2v-6.4c0-1.8-.6-2.7-2.1-2.7s-2.5 1-2.5 2.7V21H10z"/></svg><span>LinkedIn · Lea Irt</span></a><a href="https://github.com/leairt" aria-label="Lea Irt on GitHub" target="_blank" rel="noopener noreferrer"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-4 1-4-2-6-2m12 5v-3.5c0-1 .1-1.6-.5-2.2 3.3-.4 6.5-1.6 6.5-7A5.5 5.5 0 0 0 19.5 5c.1-1.1.1-2.3-.5-3-1.9 0-3.1 1-4 1.5a15 15 0 0 0-6 0C8.1 3 6.9 2 5 2c-.6.7-.6 1.9-.5 3A5.5 5.5 0 0 0 3 9.3c0 5.4 3.2 6.6 6.5 7-.6.6-.5 1.2-.5 2.2V22"/></svg><span>GitHub · leairt</span></a><a href="https://www.instagram.com/leairt/" aria-label="Lea Irt on Instagram, @leairt" target="_blank" rel="noopener noreferrer"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg><span>Instagram · @leairt</span></a></div>
+      </div>
+      <div class="footline"><span>LEA IRT © 2026</span><span>BELGRADE / PARIS</span><a class="back-top" href="#top" aria-label="Back to top"><span>Back to top</span><svg class="icon top-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5m-6 6 6-6 6 6"/></svg></a></div>
+    </footer>
+  </body>
+</html>

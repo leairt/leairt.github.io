@@ -62,6 +62,11 @@
   aspect-ratio: auto;
 }
 
+.project-card-coursework .project-card-image > img {
+  height: auto;
+  aspect-ratio: 2 / 1;
+}
+
 .project-card-image > .reconstruction-banner {
   display: block;
 }
